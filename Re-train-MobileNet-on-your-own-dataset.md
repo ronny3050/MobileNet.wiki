@@ -12,4 +12,11 @@ The dataset has to be organized such that the root folder contains sub-folders f
 ...
 ~/flower_photos/rose/anotherphoto77.jpg
 ...
-~/flower_photos/sunflower/somepicture.jpg```
+~/flower_photos/sunflower/somepicture.jpg
+```
+# 2. Running retraining script
+The retrain can be run by `python retrain.py --FLAGS`. There are many supported flag parameters, all of them are detailed below.
+
+
+
+
