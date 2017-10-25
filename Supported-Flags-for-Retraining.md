@@ -1,6 +1,6 @@
 This page details all the supported flags for retraining.
 
-# Logistics
+### Logistics
 FLAG | Help |
 -----|------|
 image_dir | Relative path to the root folder of your labeled dataset (Default '') |
