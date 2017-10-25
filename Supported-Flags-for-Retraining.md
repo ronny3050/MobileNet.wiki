@@ -12,7 +12,7 @@ summaries_dir | Path to save the summary logs for Tensorboard Visualization (Def
 model_dir | Path to save the frozen ImageNet pre-trained (Inception_v3 or Mobilenet) models (Default 'tmp/imagenet') |
 bottleneck_dir | Path to cache bottleneck layer values as text files (Default 'tmp/bottleneck') |
 
-# Dataset
+### Dataset
 FLAG | Help |
 -----|------|
 testing_percentage | Percentage of images per class to use as test set (Default 10) |
@@ -22,7 +22,7 @@ random_scale | Percentage to randomly scale up the size of the training images (
 random_crop | Percentage determining the margin to randomly crop off the training images (Default 0) |
 random_brightness | Percentage determining how much to multiply the training image pixels up or down by (Default 0) |
 
-# Training Flags
+### Training Flags
 FLAGS | Help
 ------|-----|
 learning_rate | Learning rate parameter (Default 0.01) |
@@ -36,7 +36,7 @@ center_loss | Use center loss along-side cross-entropy (Softmax) loss function (
 center_loss_alpha | Amount to update the center by (Default 0) |
 center_loss_factor | Ratio of the affect of center loss on total loss (Default 0) |
 
-# Network Configuration
+### Network Configuration
 FLAGS | Help |
 ------|------|
 final_tensor_name | Name of the output classification layer in the retrained graph |
