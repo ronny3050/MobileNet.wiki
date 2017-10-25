@@ -23,6 +23,8 @@ random_crop | Percentage determining the margin to randomly crop off the trainin
 random_brightness | Percentage determining how much to multiply the training image pixels up or down by (Default 0) |
 
 # Training Flags
+FLAGS | Help
+------|-----|
 learning_rate | Learning rate parameter (Default 0.01) |
 how_many_training_steps | Number of training steps to run until finish (Default 4000) |
 eval_step_interval | Frequency of evaluating training results (Default 10) |
